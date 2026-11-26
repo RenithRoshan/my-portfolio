@@ -50,6 +50,7 @@ export default function AboutMe(){
                             <Image
                                 src="/images/myimage.webp"
                                 alt="Renith"
+                                sizes="(max-width: 768px) 260px, 300px"
                                 fill
                                 className="rounded-md object-cover !absolute !inset-2 !w-[calc(100%-16px)] !h-[calc(100%-16px)]"
                             />
