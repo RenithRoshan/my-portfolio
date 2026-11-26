@@ -48,7 +48,7 @@ export default function AboutMe(){
                             variants={item}
                         >
                             <Image
-                                src="/images/myimage.jpg
+                                src="/images/myimage.png
                                 "
                                 alt="Renith"
                                 fill
