@@ -48,8 +48,7 @@ export default function AboutMe(){
                             variants={item}
                         >
                             <Image
-                                src="/images/myimage.webp
-                                "
+                                src="/images/myimage.webp"
                                 alt="Renith"
                                 fill
                                 className="rounded-md object-cover !absolute !inset-2 !w-[calc(100%-16px)] !h-[calc(100%-16px)]"
